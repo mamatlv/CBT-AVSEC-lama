@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBT Basic Avsec</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>CBT Basic Avsec</h1>
+        <div id="quiz-container">
+            <div id="question-section">
+                <div id="timer">Waktu: <span>35</span> detik</div>
+                <p id="question-text"></p>
+                <div id="options-container" class="options-grid"></div>
+                <div class="navigation-buttons">
+                    <button id="prev-button" class="nav-button" style="display: none;">Sebelumnya</button>
+                    <button id="next-button" class="nav-button">Selanjutnya</button>
+                    <button id="skip-button" class="nav-button">Lewati Saja</button>
+                    <button id="submit-button" class="nav-button" style="display: none;">Selesai</button>
+                </div>
+            </div>
+            <div id="result-section" style="display: none;">
+                <h2>Hasil Ujian</h2>
+                <p>Jumlah Soal: <span id="total-questions-result"></span></p>
+                <p>Jawaban Benar: <span id="correct-answers-result"></span></p>
+                <p>Jawaban Salah: <span id="wrong-answers-result"></span></p>
+                <button id="review-button">Review Jawaban Salah</button>
+                <div id="review-container" style="display: none;">
+                    <h3>Review Soal yang Salah</h3>
+                    <div id="wrong-answers-review"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
